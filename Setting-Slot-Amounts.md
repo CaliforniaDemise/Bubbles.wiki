@@ -20,7 +20,7 @@ NOTE 2: You can get bauble type ids [here](https://github.com/CaliforniaDemise/B
 NOTE 3: As of right now you can't change Bauble amounts of entities, it's an unfinished feature which will likely get implemented in 2.4.7 or 2.4.8.
 
 ### Dynamically Changing Slots
-You can change them with commands or CraftTweaker or GroovyScript.
+You can change them with commands or CraftTweaker or GroovyScript. Be sure to not change slot amounts in stuffs that can be repeated, like tick events or right click events. Use GameStages, advancement event or anything that only happens once.
 
 #### Command
 `/baubles slots grow/shrink/set <player> <bauble type> <amount>`
@@ -28,4 +28,5 @@ grow increments, shrink decrements and set sets the slot amount of the given typ
 
 To reset slots to default you can use `/baubles slots reset <player>`
 
+#### Other
 For GrS and CrT support please see their respective page.
