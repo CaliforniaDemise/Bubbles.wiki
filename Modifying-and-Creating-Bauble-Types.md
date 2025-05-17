@@ -12,6 +12,7 @@ You will need to create .json file into `config/baubles/types/baubles/charm.json
    "ores": [ "gemDiamond, "ingotGold" ]
 }
 ```
+Also if item has functionality which does stuff every tick when it's in inventory, armor or on your hand you can set it to do it in baubles inventory too. If item does it when it's in armor slot `modid:item#A`, or when it's in inventory `moid:item#I`, or when it's in your inventory or hand `modid:item#P`. You can stack them like `modid:item#AIP`.
 
 That's basically it. You can do `minecraft:coal:1` for specific metadata and use `*` to specify all items with that registry name too, by default it only sets to item with metadata of 0 and no, it doesn't support NBTs.
 If you want to change it to anything other than `baubles:charm`, you can just do `config/baubles/types/<modid>/<name>.json`.
